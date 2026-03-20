@@ -9,6 +9,7 @@
 
 <body>
 <form method="POST">
+    <h1>Mostre os números entre 10 e N.</h1>
     Número: <input type="number" name="n">
     <input type="submit" value="Enviar">
 </form>
@@ -17,14 +18,13 @@
 if(isset($_POST["n"])){
 
     $n = $_POST["n"];
-    $contN = 1;
+    $contN = 10;
 
     while($contN <= $n){
-        // echo $contN . "<br>";
+        echo $contN . "<br>";
         $contN++;
     }
     $contN -= 2;
-    echo "Existem $contN numeros menores que $n";
 
     // resolver aqui
 }
